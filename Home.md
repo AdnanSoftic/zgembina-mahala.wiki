@@ -3,3 +3,4 @@ This wiki will cover detailed information about Mahala projects, as well as how 
 
 ## Getting Started
 1. [[Home]]
+1. [[Basic commands]]
