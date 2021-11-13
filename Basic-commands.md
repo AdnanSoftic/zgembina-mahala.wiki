@@ -1,6 +1,6 @@
 # kubectl commands
 * `kubectl config get-contexts`
-* `kubectl config use-context docker-desktop`
+* `kubectl config use-context {context}`
 * `kubectl get nodes`
 * `kubectl get pod`
 * `kubectl get services`
